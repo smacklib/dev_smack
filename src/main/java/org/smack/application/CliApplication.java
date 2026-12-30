@@ -64,6 +64,7 @@ public class CliApplication
         /**
          * @deprecated  Use the @Named annotation.
          */
+        @Deprecated
         String[] argumentNames() default {};
         /**
          * @deprecated Use Command.description.

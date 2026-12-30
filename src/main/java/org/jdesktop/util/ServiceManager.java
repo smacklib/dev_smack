@@ -1,10 +1,9 @@
-/* $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Common.
- *
- * Released under Gnu Public License
- * Copyright © 2016 Michael G. Binz
+ * Copyright © 2016-2026 Michael G. Binz
  */
+
 package org.jdesktop.util;
 
 import java.util.ArrayList;

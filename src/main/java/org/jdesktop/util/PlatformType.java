@@ -1,12 +1,11 @@
 /*
- * Copyright (C) 2009 Illya Yalovyy
- * Use is subject to license terms.
+ * Smack Java @ https://github.com/smacklib/dev_smack
+ *
+ * Copyright © 2022-2026 Michael G. Binz
  */
 
 package org.jdesktop.util;
 
-import java.security.AccessController;
-import java.security.PrivilegedAction;
 import java.util.Map;
 import java.util.Objects;
 
@@ -25,7 +24,7 @@ public enum PlatformType
     FREE_BSD (
             "FreeBSD",
             "bsd",
-            "FreeBSD"),
+            "freebsd"),
     LINUX (
             "Linux",
             "lin",
@@ -90,10 +89,7 @@ public enum PlatformType
 
         activePlatformType = PlatformType.DEFAULT;
 
-        PrivilegedAction<String> doGetOSName =
-                () -> System.getProperty("os.name");
-        String osName = AccessController.doPrivileged(
-                doGetOSName);
+        String osName = System.getProperty("os.name");
 
         if (osName != null) {
             osName = osName.toLowerCase();
