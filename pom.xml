@@ -2,7 +2,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-    
+
     <groupId>smacklib</groupId>
     <artifactId>smack</artifactId>
     <version>21.412-SNAPSHOT</version>
@@ -24,6 +24,12 @@
             <url>https://maven.pkg.github.com/smacklib/dev_smack</url>
         </repository>
     </distributionManagement>
+
+<scm>
+    <connection>scm:git:https://github.com/smacklib/dev_smack.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/smacklib/dev_smack.git</developerConnection>
+    <url>https://github.com/smacklib/dev_smack</url>
+</scm>
 
     <build>
         <plugins>
@@ -54,7 +60,13 @@
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.7.0</version>
             </plugin>
-            
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-release-plugin</artifactId>
+                <version>3.3.1</version>
+            </plugin>
+
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-jar-plugin</artifactId>
