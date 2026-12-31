@@ -1,8 +1,9 @@
 /*
  * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Copyright © 2014-2022 Michael G. Binz
+ * Copyright © 2014-2026 Michael G. Binz
  */
+
 package org.smack.util.resource;
 
 import java.io.ByteArrayInputStream;

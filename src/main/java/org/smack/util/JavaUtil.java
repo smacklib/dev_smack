@@ -1,8 +1,9 @@
 /*
  * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Copyright © 2011-2022 Michael G. Binz
+ * Copyright © 2011-2026 Michael G. Binz
  */
+
 package org.smack.util;
 
 import java.io.IOException;

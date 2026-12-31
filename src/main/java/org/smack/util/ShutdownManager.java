@@ -1,7 +1,9 @@
-/* $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Copyright © 2003-2015 Michael G. Binz
+ * Copyright © 2003-2026 Michael G. Binz
  */
+
 package org.smack.util;
 
 import java.util.Stack;
@@ -11,7 +13,6 @@ import java.util.Stack;
  * <code>Runtime.addShutdownHook()</code> is that this happens in LIFO order.
  *
  * @see  java.lang.Runtime#addShutdownHook(Thread)
- * @version $Rev$
  */
 public final class ShutdownManager
 {

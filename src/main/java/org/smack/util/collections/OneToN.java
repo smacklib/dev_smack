@@ -1,10 +1,11 @@
-/* $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Common.
- *
- * Released under Gnu Public License
- * Copyright © 2010 Michael G. Binz
+ * Copyright © 2010-2026 Michael G. Binz
  */
+
+/* Released under Gnu Public License */
+
 package org.smack.util.collections;
 
 import java.util.AbstractMap;
@@ -17,7 +18,6 @@ import java.util.function.Supplier;
  * A one-to-n relationship. Allows to customize the used map
  * implementation as well as the concrete to-n holder.
  *
- * @version $Rev$
  * @author Michael Binz
  *
  * @param <K> The key type.

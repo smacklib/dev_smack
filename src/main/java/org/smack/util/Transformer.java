@@ -1,10 +1,11 @@
-/* $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Michael's Application Construction Kit (MACK)
- *
- * Released under Gnu Public License
- * Copyright © 2008 Michael G. Binz
+ * Copyright © 2008-2026 Michael G. Binz
  */
+
+/* Released under Gnu Public License */
+
 package org.smack.util;
 
 import java.lang.reflect.Array;
@@ -21,7 +22,6 @@ import java.util.logging.Logger;
  * @param <T> The transformation target type.
  * @param <F> The transformation source type.
  *
- * @version $Rev$
  * @author Michael Binz
  */
 public class Transformer<T, F>

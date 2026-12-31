@@ -1,8 +1,9 @@
 /*
  * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Copyright © 2012-2023 Michael G. Binz
+ * Copyright © 2012-2026 Michael G. Binz
  */
+
 package org.smack.util.collections;
 
 import java.lang.reflect.Array;

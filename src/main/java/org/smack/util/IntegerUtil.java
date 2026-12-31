@@ -1,10 +1,11 @@
-/* $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Common.
- *
- * Released under Gnu Public License
- * Copyright © 2018 Michael G. Binz
+ * Copyright © 2018-2026 Michael G. Binz
  */
+
+/* Released under Gnu Public License */
+
 package org.smack.util;
 
 import java.util.ArrayList;

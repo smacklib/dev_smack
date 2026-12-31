@@ -1,8 +1,9 @@
-/**
+/*
  * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Copyright © 2021 Michael G. Binz
+ * Copyright © 2021-2026 Michael G. Binz
  */
+
 package org.smack.util.converters;
 
 /**

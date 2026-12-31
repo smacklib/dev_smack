@@ -1,8 +1,9 @@
-/* $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Unpublished work.
- * Copyright © 2018 Michael G. Binz
+ * Copyright © 2018-2026 Michael G. Binz
  */
+
 package org.smack.util;
 
 import java.io.BufferedInputStream;

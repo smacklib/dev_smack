@@ -1,8 +1,9 @@
 /*
  * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Copyright © 2016-21 Michael G. Binz
+ * Copyright © 2016-2026 Michael G. Binz
  */
+
 package org.smack.application;
 
 import java.awt.Image;

@@ -1,10 +1,11 @@
-/* $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Common.
- *
- * Released under Gnu Public License
- * Copyright © 2012 Michael G. Binz
+ * Copyright © 2012-2026 Michael G. Binz
  */
+
+/* Released under Gnu Public License */
+
 package org.smack.util.io;
 
 import java.io.InputStream;
@@ -13,7 +14,6 @@ import java.io.OutputStream;
 /**
  * A simple pipe.  Write to the write end, read from the read end.
  *
- * @version $Rev$
  * @author Michael Binz
  */
 public interface Pipe extends AutoCloseable

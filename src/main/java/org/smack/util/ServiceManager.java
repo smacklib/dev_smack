@@ -1,10 +1,11 @@
-/* $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Common.
- *
- * Released under Gnu Public License
- * Copyright © 2016 Michael G. Binz
+ * Copyright © 2016-2026 Michael G. Binz
  */
+
+/* Released under Gnu Public License */
+
 package org.smack.util;
 
 import java.lang.reflect.InvocationTargetException;
@@ -16,7 +17,6 @@ import java.util.Map;
 /**
  * Management of ApplicationServices.
  *
- * @version $Rev$
  * @author Michael Binz
  */
 public final class ServiceManager

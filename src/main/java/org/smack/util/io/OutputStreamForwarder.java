@@ -1,10 +1,11 @@
-/* $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Common.
- *
- * Released under Gnu Public License
- * Copyright © 2012 Michael G. Binz
+ * Copyright © 2012-2026 Michael G. Binz
  */
+
+/* Released under Gnu Public License */
+
 package org.smack.util.io;
 
 import java.io.IOException;
@@ -19,7 +20,6 @@ import org.jdesktop.util.InterruptibleThread;
  * An output stream that decouples the writing thread from the thread that
  * forwards the data to the passed target stream.
  *
- * @version $Rev$
  * @author Michael Binz
  */
 final public class OutputStreamForwarder

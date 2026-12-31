@@ -1,8 +1,9 @@
 /*
  * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Copyright © 2009-2023 Michael G. Binz
+ * Copyright © 2009-2026 Michael G. Binz
  */
+
 package org.smack.util;
 
 /**

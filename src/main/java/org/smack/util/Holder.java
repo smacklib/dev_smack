@@ -1,8 +1,9 @@
 /*
  * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Copyright © 2016-22 Michael G. Binz
+ * Copyright © 2016-2026 Michael G. Binz
  */
+
 package org.smack.util;
 
 import java.util.Objects;
