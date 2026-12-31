@@ -1,7 +1,5 @@
 /*
- * $Id$
- *
- * Copyright © 2019 Michael G. Binz
+ * Copyright © 2026 Michael G. Binz
  */
 module framework.smack {
     requires transitive java.desktop;
@@ -40,7 +38,6 @@ module framework.smack {
     provides org.smack.util.converters.StringConverterExtension with
         org.smack.util.converters.PrimitivesBundle;
 
-    exports org.jdesktop.application;
     exports org.jdesktop.util;
     exports org.jdesktop.util.converters;
     exports org.smack.application;
