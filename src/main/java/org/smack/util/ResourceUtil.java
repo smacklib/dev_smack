@@ -18,7 +18,6 @@ import java.util.stream.Collectors;
 /**
  * Resource Bundle helpers.
  *
- * @version $Rev$
  * @author Michael Binz
  * @deprecated Moved to util.resources
  */

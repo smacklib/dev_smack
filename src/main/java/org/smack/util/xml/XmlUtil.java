@@ -1,9 +1,9 @@
-/**
- * $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Unpublished work.
- * Copyright © 2019 Michael G. Binz
+ * Copyright © 2019-2026 Michael G. Binz
  */
+
 package org.smack.util.xml;
 
 import java.io.ByteArrayOutputStream;

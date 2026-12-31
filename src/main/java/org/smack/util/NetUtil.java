@@ -1,10 +1,11 @@
-/* $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Common util.
- *
- * Released under Gnu Public License
- * Copyright © 2015 Michael G. Binz
+ * Copyright © 2015-2026 Michael G. Binz
  */
+
+/* Released under Gnu Public License */
+
 package org.smack.util;
 
 import java.io.IOException;
@@ -23,7 +24,6 @@ import java.util.logging.Logger;
 /**
  * Net related utility classes.
  *
- * @version $Rev$
  * @author Michael Binz
  */
 public class NetUtil

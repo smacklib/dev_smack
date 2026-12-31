@@ -1,3 +1,9 @@
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
+ *
+ * Copyright © 2026 Michael G. Binz
+ */
+
 package org.smack.util.io;
 
 import java.io.Closeable;

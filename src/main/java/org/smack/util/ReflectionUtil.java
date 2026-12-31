@@ -1,10 +1,10 @@
-/* $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Common.
- *
- * Released under Gnu Public License
- * Copyright © 2010 Michael G. Binz
+ * Copyright © 2010-2026 Michael G. Binz
  */
+
+/* Released under Gnu Public License */
 
 package org.smack.util;
 
@@ -27,7 +27,6 @@ import java.util.logging.Logger;
 /**
  * Reflection helpers.
  *
- * @version $Rev$
  * @author Michael Binz
  */
 public final class ReflectionUtil

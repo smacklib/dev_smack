@@ -1,7 +1,14 @@
 /*
+ * Smack Java @ https://github.com/smacklib/dev_smack
+ *
+ * Copyright © 2006-2026 Michael G. Binz
+ */
+
+/*
  * Copyright (C) 2006 Sun Microsystems, Inc. All rights reserved. Use is
  * subject to license terms.
  */
+
 package org.smack.application;
 
 import java.awt.Rectangle;

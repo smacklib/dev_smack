@@ -1,10 +1,11 @@
-/* $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Common.
- *
- * Released under Gnu Public License
- * Copyright © 2010 Michael G. Binz
+ * Copyright © 2010-2026 Michael G. Binz
  */
+
+/* Released under Gnu Public License */
+
 package org.smack.util;
 
 import java.text.MessageFormat;
@@ -13,7 +14,6 @@ import java.text.MessageFormat;
  * A time duration.  Used for printing and for splitting millisecond times
  * into their day, hour, minute etc. units.
  *
- * @version $Rev$
  * @author Michael Binz
  */
 public final class Duration

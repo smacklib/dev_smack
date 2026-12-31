@@ -1,8 +1,9 @@
-/* $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Unpublished work.
- * Copyright © 2016 Michael G. Binz
+ * Copyright © 2016-2026 Michael G. Binz
  */
+
 package org.smack.util;
 
 import java.util.Arrays;

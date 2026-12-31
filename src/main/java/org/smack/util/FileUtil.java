@@ -1,8 +1,9 @@
 /*
  * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Copyright © 2008-21 Michael G. Binz
+ * Copyright © 2008-2026 Michael G. Binz
  */
+
 package org.smack.util;
 
 import java.io.BufferedReader;

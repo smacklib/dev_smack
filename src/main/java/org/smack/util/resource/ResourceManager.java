@@ -1,8 +1,9 @@
 /*
  * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Copyright © 2017-21 Michael G. Binz
+ * Copyright © 2017-2026 Michael G. Binz
  */
+
 package org.smack.util.resource;
 
 import static java.lang.annotation.ElementType.FIELD;
@@ -37,7 +38,6 @@ import org.smack.util.converters.StringConverter.Converter;
 /**
  * A ResourceManager.
  *
- * @version $Rev$
  * @author Michael Binz
  */
 public class ResourceManager

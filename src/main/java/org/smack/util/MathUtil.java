@@ -1,9 +1,9 @@
-/* $Id$
+/*
+ * Smack Java @ https://github.com/smacklib/dev_smack
  *
- * Common.
- *
- * Copyright © 2005-2012 Michael G. Binz
+ * Copyright © 2005-2026 Michael G. Binz
  */
+
 package org.smack.util;
 
 import java.awt.Point;
